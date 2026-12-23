@@ -1,0 +1,8 @@
+streamlit==1.64.0
+pandas
+numpy
+scikit-learn==1.9.1
+joblib
+matplotlib
+requests
+tzdata
