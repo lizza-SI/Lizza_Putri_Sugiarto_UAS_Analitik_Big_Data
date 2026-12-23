@@ -1,0 +1,1 @@
+# Lizza_Putri_Sugiarto_UAS_Analitik_Big_Data
